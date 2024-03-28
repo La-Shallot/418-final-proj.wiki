@@ -1,7 +1,7 @@
 
 # Parallelizing Kanade-Lucas-Tomasi (Jessica Dai & Charlotte Wang)
 
-## URL: 
+## URL: [LINK](https://github.com/La-Shallot/418-final-proj/wiki/Home)
 ## Summary
 The project is centered around the Kanade-Lucas-Tomasi algorithm. This is a computer vision algo used for object tracking. We will be implementing the algorithm using the OpenMP framework and CUDA framework to compare the performance on CPU vs GPUs. 
 
