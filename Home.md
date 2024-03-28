@@ -11,6 +11,7 @@ KLT is used to track objects across frames of a video.
 
 The algorithm this is based off of is the Lucas-Kanade algorithm, which is a general algorithm for tracking optical flow across a video sequence. The idea is that given a template, a smaller image of an object we want to track across the larger video, we can apply a parametized warp to the template, and match that to the image. To figure out exactly what the parameter of the warp is, we calculate the X and Y gradients across the image(by a convolution), and then updating the the wrap parameters accordingly. This process is iterated until the parameters converge. A graph of the operations involved in the process is below.  
 
+![Lucas-Kanade Graph](https://github.com/La-Shallot/418-final-proj/blob/main/Pasted%20image%2020240327194518.png)
 
 The main modification from the Lucas-Kanade algorithm for KLT is that the algorithm is now only run on pixels of interest. In most cases, these points are defined to be corners, which can be identified in an image by a Harris corner detector(which does so by convolution and then filtering on the convoluted values). 
 
