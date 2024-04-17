@@ -1,5 +1,8 @@
 # Midway Report - KLT Tracker
 
+## Link URL to Page
+https://github.com/La-Shallot/418-final-proj/wiki/Progress-Update
+
 ## Upcoming Schedule
 | Date       | Task      |
 |------------|-----------|
