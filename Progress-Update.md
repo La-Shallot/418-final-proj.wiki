@@ -39,7 +39,7 @@ https://github.com/La-Shallot/418-final-proj/wiki/Progress-Update
     - Most object tracking datasets are tested on more advanced trackers
 
 
-##Deliverables
+## Deliverables
 We believe we can deliver graphs and demos of our results. Hopefully, we can show such tracking on live racing footage. The graphs we will aim to have ready first and it will be very nice to have a few demos to show. 
 We will not be focusing on a CUDA approach as discussed in our proposal since it already exists.
 
